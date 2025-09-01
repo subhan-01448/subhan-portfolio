@@ -1,0 +1,6 @@
+portfolio/
+├── images/                ← Apni images yahan daalo
+├── data.json              ← Sirf yahan title & description likho
+├── index.html             ← Portfolio page (animations ready)
+├── style.css              ← Modern animated styling
+├── script.js              ← Data load + animation logic
